@@ -1,4 +1,4 @@
-# Token Studio
+# Token Studio | Design Token Management & Design Systems
 
 A zero-dependency, single-file design token and UI system workbench built with HTML, CSS, and vanilla JavaScript.
 
